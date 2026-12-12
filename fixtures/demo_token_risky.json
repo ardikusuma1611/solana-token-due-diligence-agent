@@ -1,0 +1,1 @@
+{"_attribution":"Offline fixture — fictional demo token, not market data","market":{"liquidity_usd":4200,"market_cap_usd":310000,"price_change_24h_pct":-68.0,"price_usd":0.0009,"volume_24h_usd":26000},"onchain":{"pool_count":1,"top10_holder_pct":71.2},"security":{"freeze_authority_active":true,"mint_authority_active":true},"token":{"name":"Demo Risky Token","symbol":"DRT"}}
